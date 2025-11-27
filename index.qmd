@@ -1,0 +1,27 @@
+<!-- Este arcivo es para capitulo 1 -->
+# PRESENTACIÓN {.unnumbered}
+
+Señor Decano de la Facultad 
+
+\begin{flushright}
+Atentamente, \\
+Nombre del autor
+\end{flushright}
+
+# RESUMEN {.unnumbered}
+
+En la presente 
+
+***Palabras clave:** PCA.*  
+
+# RESUMO {.unnumbered}
+
+A presente .
+
+***Palavras-chave:** ACP.*
+
+# INTRODUCCIÓN {.unnumbered}
+
+El
+
+

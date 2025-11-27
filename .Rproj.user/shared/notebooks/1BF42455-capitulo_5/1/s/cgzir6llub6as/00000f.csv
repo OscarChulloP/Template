@@ -1,0 +1,8 @@
+"0","#| fig-cap: Región septentrional o norte del mar peruano"
+"0","#| label: fig-septe"
+"0","library(""sf"")"
+"0","library(""ggspatial"")"
+"0","world_points<- st_centroid(world)"
+"0","world_points <- cbind(world, st_coordinates(st_centroid(world$geometry)))"
+"0",""
+"0","ggplot(data = world) + geom_sf(fill= ""antiquewhite"") + geom_text(data= world_points,aes(x=X, y=Y, label=name), color = ""darkblue"", fontface = ""bold"", check_overlap = FALSE) + annotate(geom = ""text"", y = -4.9282844725247115, x=-79.81528929152506, label = ""Perú"", fontface = ""italic"", color = ""grey22"", size = 5) + annotate(geom = ""text"", y = -3.9774279387836375, x=-79.44946873360392, label = ""Ecuador"", fontface = ""italic"", color = ""grey22"", size = 5) + annotate(geom = ""text"", y = -4.24, x=-82.5, label = ""Océano pacífico"", fontface = ""italic"", color = ""blue"", size = 3) + annotate(geom = ""text"", y = -5.9, x=-81, label = ""Península de Illescas"", fontface = ""italic"", color = ""blue"", size = 3)+ annotate(geom = ""text"", y = -3.41, x=-80.3, label = ""Boca de capones"", fontface = ""italic"", color = ""blue"", size = 3)+ geom_hline(yintercept = -5.9, linetype=2,color=2)+ geom_hline(yintercept = -3.4, linetype=2,color=3)+ annotation_scale(location = ""bl"", width_hint = 0.5) + annotation_north_arrow(location = ""bl"", which_north = ""true"", pad_x = unit(0.75, ""in""), pad_y = unit(0.5, ""in""), style = north_arrow_fancy_orienteering) + coord_sf(xlim = c(-85, -79), ylim = c(-6.5, -3), expand = FALSE) + xlab(""Longitud"") + ylab(""Latitud"") + theme(panel.grid.major = element_line(color = gray(.9), linetype = ""dashed"", size = 0.5), panel.background = element_rect(fill = ""aliceblue""))"

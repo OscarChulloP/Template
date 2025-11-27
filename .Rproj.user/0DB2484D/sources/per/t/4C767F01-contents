@@ -1,0 +1,114 @@
+project:
+  type: book
+editor: source
+
+## En el formato YML podemos establecer nuevos codigos
+## Los cuales se muestran en "before-body.tex"
+
+## Autor 1
+autor1: "Nombre el autor 1"
+orcid1: "0000-0000-0000-0001" 
+
+## Autor 2 (DESHABILITADO)
+#autor2: "Nombre el autor 2"
+#orcid2: "0000-0000-0000-0002" 
+
+## Asesor
+asesor1: "Nombre del asesor 1"
+asesor1orcid: "0000-0000-0000-0011" ## Si se desea se puede 
+## ampliar esta seccion para un segundo asesor
+
+## Formato del libro
+book:
+  # Coloca el titulo de tu tesis
+  title: "Título de mi tesis"
+  date: "2025"
+  date-format: "YYYY"
+  # En chapters debes enumerar todos los archivos qmd, 
+  # OJO: a "index.qmd" no le puedes cambiar el nombre
+  chapters:
+    - index.qmd
+    - capitulo_1.qmd
+    - capitulo_2.qmd 
+    - capitulo_3.qmd
+    - capitulo_4.qmd
+    - capitulo_5.qmd
+    - concl_recom.qmd
+    - references.qmd
+    - anexos.qmd
+# Coloca el logo central para la caratula
+cover: image\unsaac.png
+# "references.bib" es en formato bibLatex para las referencias
+bibliography: references.bib
+csl: apa.csl
+format:
+  html:
+    theme: cosmo
+  pdf:
+    documentclass: scrreprt
+    keep-tex: true
+    toc: true # Habilita indice de contenidos
+    lof: true # Habilita indice de figuras 
+    lot: true # Habilita indice de tablas
+    toc-depth: 3
+    number-sections: true
+    toc-title: "Índice general" # Título del indice de contenidos
+    geometry: # margenes
+      - inner=2.54cm
+      - outer=2.54cm
+      - top=2.54cm
+      - bottom=2.54cm
+      - headsep=22pt
+      - headheight=11pt
+      - footskip=33pt
+      - ignorehead
+      - ignorefoot
+      - heightrounded
+    indent: true
+    linestretch: 2
+    fontsize: 12pt
+    mainfont: "Times New Roman"
+    sansfont: "Arial"
+    monofont: "Courier New"
+### Las siguientes tres lineas de código son en lenguaje
+### Latex para caracterizar el documento
+    template-partials:
+      - tex\before-body.tex  ### Carátula que integra latex con YML
+include-in-header: tex\include-in-header.tex ### códigos latex
+include-before-body: tex\include-in-body.tex ### identación
+crossref:
+  fig-title: \textbf{Figura}
+  fig-labels: arabic
+  fig-prefix: figura  ## Prefijo de ref. cruzada de figuras
+  tbl-title: \textbf{Tabla}
+#  title-delim: " "
+  tbl-prefix: tabla ## Prefijo de ref. cruzada de tablas
+  lot-title: "Índice de tablas"
+  lof-title: "Índice de figuras"
+  eq-prefix: ecuación ## Prefijo de ref. cruzada de ecuaciones
+
+## Establece el idioma
+lang: es
+
+## Coloca las dedicatorias
+dedicatoria1: "A mis padres."
+dedicatoria2: "A esa persona "
+dedicatoria3: "A la comunidad científica de R"
+dedicatoria4: "A todos ustedes"
+
+## Coloca los agradecimientos
+agradecimiento1: "Quiero expresar mi más profundo agradecimiento"
+agradecimiento2: "A la Universidad"
+agradecimiento3: "Mi gratitud a"
+agradecimiento4: "A mis grandes amigos"
+agradecimiento5: "Agradezco a MUSE"
+agradecimiento6: "A la comunidad de R"
+
+## Datos con formato YML
+universidad: "UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO"
+facultad: "FACULTAD DE CIENCIAS QUÍMICAS, FÍSICAS Y MATEMÁTICAS"
+escuela: "ESCUELA PROFESIONAL DE MATEMÁTICA"
+fig-cap-location: top
+#fig-align: default
+departamento: CUSCO
+pais: PERÚ

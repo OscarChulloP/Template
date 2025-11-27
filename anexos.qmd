@@ -1,0 +1,13 @@
+# ANEXOS {.unnumbered}
+
+\blandscape
+
+## Anexo A: Matriz de consistencia
+
+![](anexo/consistencia.pdf){width=95%}
+\elandscape
+\newpage
+
+## Anexo B. Datos {.unnumbered}
+
+![](anexo/ph3.pdf){width=90%}

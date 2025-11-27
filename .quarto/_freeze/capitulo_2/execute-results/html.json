@@ -1,0 +1,15 @@
+{
+  "hash": "850957c47e2127ae3008ea02f6c54fb9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "# Formas de citar en Quarto\n\nLa citacion del tipo 1 es:\n\nSegún @opesq la ........\n\nLA citacion del tipo 2 es:\n\nSee for additional discussion of literate programming.[@opesq]\n\nCódigo de r: se puede ver un codigo r con su ejecución o salida que se va a presentar en este archivo, ver codigo \n\n\n\n\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n\n\n\n\n\n\n\nCódigo de r: se puede solo la ejecucion de un codigo ´r´ o solo su salida el cual que se va a presentar en este archivo\n\n\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n\n\n\n\n\n\n\nCódigo de r: se puede solo el código codigo ´r´ pero no siu ejecución o salida , como se muestra a continuación:\n\n\n\n\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n:::\n\n\n\n\n\n\n\n\n## Ecuación\n\nVe la siguiente ecuación demostrativa de la calidad de renderizado de quarto\n\n$$\nS_n = \\frac{X_1 + X_2 + \\cdots + X_n}{n}\n      = \\frac{1}{n}\\sum_{i}^{n} X_i\n$$ {#eq-clt}\n\nEste es un ejemplo de figura\n\n### uansnas\n\n![hola](imagen/unsaac.png \"Title: el hechiocero\"){fig-alt=\"A drawing of an elephant.\" fig-align=\"left\" width=20% #fig-unsaac}\n\nver figura @fig-unsaac para ....\n\n\\begin{figure}\n\\includegraphics[width=4cm]{imagen/unsaac.png}\n\\end{figure}\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

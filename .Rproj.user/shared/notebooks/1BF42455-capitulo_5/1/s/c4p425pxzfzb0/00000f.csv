@@ -1,0 +1,4 @@
+"0","library(""rnaturalearth"")"
+"0","library(""rnaturalearthdata"")"
+"0","library(""sf"")"
+"0","world <- ne_countries(scale = ""medium"", returnclass = ""sf"")"

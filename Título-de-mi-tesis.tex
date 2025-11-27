@@ -1,0 +1,869 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  spanish,
+  12pt,
+  letterpaper,
+]{scrreprt}
+\usepackage{xcolor}
+\usepackage[inner=2.54cm,outer=2.54cm,top=2.54cm,bottom=2.54cm,headsep=22pt,headheight=11pt,footskip=33pt,ignorehead,ignorefoot,heightrounded]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{Times New Roman}
+  \setsansfont[]{Arial}
+  \setmonofont[]{Courier New}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{241,243,245}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.40,0.45,0.13}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\ExtensionTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.28,0.35,0.67}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.46,0.62}{#1}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.07,0.07,0.07}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\ifPDFTeX
+\else
+\babelfont{rm}[]{Times New Roman}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\addtokomafont{disposition}{\rmfamily}
+\KOMAoptions{chapterprefix=false,appendixprefix=true}
+\KOMAoptions{headings=small}
+\setkomafont{pageheadfoot}{\normalfont\normalcolor\footnotesize}
+\setkomafont{pagenumber}{\normalfont\normalcolor\footnotesize}
+
+%%% Establecemos el formato de los capitulos en el texto
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\theequation}{\arabic{equation}}
+
+\usepackage{indentfirst}
+\usepackage{pdfpages}
+
+%%% Paquete para insertar paginas horizontales
+\usepackage{pdflscape}
+\newcommand{\blandscape}{\begin{landscape}}
+\newcommand{\elandscape}{\end{landscape}}
+
+\usepackage[none]{hyphenat}
+\usepackage[justification=raggedright,singlelinecheck=false]{caption}
+\DeclareCaptionFormat{myformat}{#1\par\itshape#3}
+\captionsetup{format=myformat}
+\renewcommand{\chapterlinesformat}[2]{%
+  \centering #2%
+}
+\usepackage{chngcntr}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+\makeatletter
+\@ifpackageloaded{bookmark}{}{\usepackage{bookmark}}
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Tabla de contenidos}
+\else
+  \newcommand\contentsname{Tabla de contenidos}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Índice de figuras}
+\else
+  \newcommand\listfigurename{Índice de figuras}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Índice de tablas}
+\else
+  \newcommand\listtablename{Índice de tablas}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{\textbf{Figura}}
+\else
+  \newcommand\figurename{\textbf{Figura}}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{\textbf{Tabla}}
+\else
+  \newcommand\tablename{\textbf{Tabla}}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listado}
+\newcommand*\listoflistings{\listof{codelisting}{Listado de Listados}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Título de mi tesis},
+  pdflang={es},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Título de mi tesis}
+\author{}
+\date{2024}
+\begin{document}
+\pagenumbering{roman} %%numeracion en numeros romanos hasta antes de indice
+\thispagestyle{empty} %% Se omite la numeracion para la carátula
+
+                    %%%%% CARÁTULA %%%%%
+\hspace{0.075\textwidth} 
+\begin{minipage}[b][\textheight][s]{0.85\textwidth}
+
+%% Formalidad, encabezado nombrev de: U,Facultad,etc
+\begin{center}
+\textbf{\large{UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO}} \\
+\textbf{\large{FACULTAD DE CIENCIAS QUÍMICAS, FÍSICAS Y MATEMÁTICAS}} \\
+\textbf{\large{ESCUELA PROFESIONAL DE MATEMÁTICA}} \\
+\vspace{1\baselineskip}
+
+%% Logo central
+\includegraphics[width=3cm]{image/unsaac.png}
+\vspace{1\baselineskip}
+
+% Parte tesis encuadrada
+\Large{\textbf{TESIS:}} \\
+\hrulefill \\
+{\Large\bfseries{Título de mi tesis}} \\
+\hrulefill 
+\end{center}
+
+%%%% Editar a criterio propio
+\large{
+\flushleft 
+\hspace{6cm} \textbf{PRESENTADO POR:} \\ \hspace{6cm}
+%%%% Autor 1 %%%%
+\large{Nombre el autor 1}\\
+\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm} 0000-0000-0000-0001 \\
+%%%% Autor 2 DESHABILITADO
+%\hspace{6cm} \large{}\\
+%\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm}  \\
+
+\smallskip
+\hspace{6cm} \textbf{PARA OPTAR AL TÍTULO} \\
+\hspace{6cm} \textbf{PROFESIONAL DE LICENCIADO} \\
+\hspace{6cm} \textbf{EN MATEMÁTICA MENCIÓN} \\
+\hspace{6cm} \textbf{ESTADÍSTICA} \\
+\smallskip
+
+\smallskip
+\hspace{6cm} \textbf{ASESOR(A):} \\ \hspace{6cm}
+{\large{Nombre del asesor 1}} \\
+\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm} 0000-0000-0000-0011
+}
+
+\vfill
+
+\begin{center}
+\Large{CUSCO - PERÚ} \\
+\Large{2024}
+\vspace{0.1\textheight}
+\end{center}
+\end{minipage}
+
+%%%%%%%%% FIN DE CARÁTULA %%%%%
+
+%%% Colocar capitulo y pagina sobre el índice
+\addtocontents{toc}{\hspace{-0.1mm} \textbf{Capítulos}}
+\addtocontents{toc}{\hfill \textbf{Página} \par}
+\addtocontents{toc}{\vspace{-2mm} \hspace{-7.5mm} \hrule \par}
+
+%%% Editar dedicatoria
+\begin{flushright}
+  \vspace*{5cm}
+\textit{\textbf{\large{Dedicatoria}}} \\
+\vspace{1em}
+\begin{minipage}{10cm}
+\textit{A mis padres.}
+\vspace{1em} \\
+\textit{A esa persona}
+\vspace{1em} \\
+\textit{A la comunidad científica de R}
+\vspace{1em} \\
+\textit{A todos ustedes}
+\vspace{1em} \\
+\textit{} \\
+\vspace*{1em} \\
+\end{minipage} \\
+
+\textit{Oscar} \\ %%% Nombre del autor de la dedicatoria
+\end{flushright}
+
+\pagebreak %% no quitar porque se juntara todo
+
+%% Editar agradecimiento
+\begin{minipage}{10cm}
+\begin{center}
+\textbf{AGRADECIMIENTOS}
+\end{center}
+
+Quiero expresar mi más profundo agradecimiento
+\vspace{1em} \\
+A la Universidad
+\vspace{1em} \\
+Mi gratitud a
+\vspace{1em} \\
+A mis grandes amigos 
+\vspace{1em} \\
+Agradezco a MUSE
+\vspace{1em} \\
+A la comunidad de R
+\end{minipage}
+
+%\flushleft
+\setlength{\parindent}{0.5in}
+\let\mainmatterreal\mainmatter
+\let\mainmatter\relax
+
+\renewcommand*\contentsname{Índice general}
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\listoffigures
+\listoftables
+
+\setstretch{2}
+\bookmarksetup{startatroot}
+
+\chapter*{PRESENTACIÓN}\label{presentaciuxf3n}
+\addcontentsline{toc}{chapter}{PRESENTACIÓN}
+
+\markboth{PRESENTACIÓN}{PRESENTACIÓN}
+
+Señor Decano de la Facultad
+
+\begin{flushright}
+Atentamente, \\
+Nombre del autor
+\end{flushright}
+
+\bookmarksetup{startatroot}
+
+\chapter*{RESUMEN}\label{resumen}
+\addcontentsline{toc}{chapter}{RESUMEN}
+
+\markboth{RESUMEN}{RESUMEN}
+
+En la presente
+
+\emph{\textbf{Palabras clave:} PCA.}
+
+\bookmarksetup{startatroot}
+
+\chapter*{RESUMO}\label{resumo}
+\addcontentsline{toc}{chapter}{RESUMO}
+
+\markboth{RESUMO}{RESUMO}
+
+A presente .
+
+\emph{\textbf{Palavras-chave:} ACP.}
+
+\bookmarksetup{startatroot}
+
+\chapter*{INTRODUCCIÓN}\label{introducciuxf3n}
+\addcontentsline{toc}{chapter}{INTRODUCCIÓN}
+
+\markboth{INTRODUCCIÓN}{INTRODUCCIÓN}
+
+El
+
+\bookmarksetup{startatroot}
+
+\chapter{PLANTEAMIENTO DEL PROBLEMA}\label{planteamiento-del-problema}
+
+\pagenumbering{arabic}
+
+\section{Situación problemática}\label{situaciuxf3n-problemuxe1tica}
+
+El sector .
+
+\section{Formulación del problema}\label{formulaciuxf3n-del-problema}
+
+En .
+
+\subsection{Problema general}\label{problema-general}
+
+¿Cuál es
+
+\subsection{Problemas específicos}\label{problemas-especuxedficos}
+
+\begin{itemize}
+\tightlist
+\item
+  ¿Cómo es
+\end{itemize}
+
+\section{Justificación de la
+investigación}\label{justificaciuxf3n-de-la-investigaciuxf3n}
+
+\subsection{Justificación teórica}\label{justificaciuxf3n-teuxf3rica}
+
+La
+
+\subsection{Justificación
+metodológica}\label{justificaciuxf3n-metodoluxf3gica}
+
+La presente investigación
+
+\subsection{Justificación social}\label{justificaciuxf3n-social}
+
+La investigación
+
+\section{Objetivos de la
+investigación}\label{objetivos-de-la-investigaciuxf3n}
+
+\subsection{Objetivo general}\label{objetivo-general}
+
+Determinar
+
+\subsection{Objetivos específicos}\label{objetivos-especuxedficos}
+
+\begin{itemize}
+\tightlist
+\item
+  Caracterizar
+\end{itemize}
+
+\section{Quarto}\label{quarto}
+
+\subsection{Citaciones}\label{citaciones}
+
+La citación del tipo 1 es:
+
+Según Toledo Manrique (2010) la \ldots\ldots.. tiene \ldots{}
+
+La citación del tipo 2 es:
+
+Se tiene que \ldots{} es \ldots{} .(Toledo Manrique, 2010)
+
+\subsection{Salidas de R}\label{salidas-de-r}
+
+\textbf{Código de r:} se puede ver un código R con su ejecución o
+salida.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\DecValTok{1} \SpecialCharTok{+} \DecValTok{1}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+[1] 2
+\end{verbatim}
+
+\textbf{Código de r:} se puede ver solo la ejecución de un código ´r´:
+
+\begin{verbatim}
+[1] 2
+\end{verbatim}
+
+\textbf{Código de r:} se puede ver solo el código código ´r´ pero no su
+ejecución:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\DecValTok{1} \SpecialCharTok{+} \DecValTok{1}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{Referenciación de
+ecuaciones}\label{referenciaciuxf3n-de-ecuaciones}
+
+Para insertar una ecuación colocamos la ecuación en formato látex entre
+\$ para hacerlo en formato de linea, o entre \$\$ para centrar la
+ecuación como se muestra a continuación
+
+En la siguiente ecuación \$1+1=2\$, se mostraría como: \(1+1=2\), lo
+cual es bastante útil, en cambio si colocamos entre \$\$ y al final
+\{\#eq-nombredelaecuación\} se enumerará automáticamente y se podra
+refereneciar usando @eq-nombre, como ejemplo tenemos la primera ecuación
+del documento para referenciarla
+
+\begin{equation}\phantomsection\label{eq-nombre}{
+S_n = \frac{X_1 + X_2 + \cdots + X_n}{n}
+      = \frac{1}{n}\sum_{i}^{n} X_i
+}\end{equation}
+
+El prefijo ``eq-'' es necesario para la referenciación de la ecuación
+
+Según la ecuación~\ref{eq-nombre} se tiene que\ldots{}
+
+También se puede editar el prefijo ``ecuación'' (predeterminado) por
+``fórmula'', de la siguiente forma {[}fórmula @eq-nombre{]} lo cual nos
+resultará:
+
+Según la fórmula~\ref{eq-nombre} se tiene que\ldots{}
+
+\subsection{Referenciación de
+figuras}\label{referenciaciuxf3n-de-figuras}
+
+Para referenciar figuras se coloca \#fig-nombredefigura en las
+caracteristicas de la figura y para citarlas simplemente colocamos
+@fig-nombredelafigura.
+
+\subsection{Figura markdown}\label{figura-markdown}
+
+Para insertar el logo de la unsaac colocamos !{[}Unsaac
+logo{]}(imagen/unsaac.png)\{width=20\% \#fig-unsaac .center\}, ``Unsaac
+logo'' es el título de la figura y siempre esta entre corchetes, se
+pueden colocar ams caracteristicas en la parte que esta entre llaves,
+ahi mismo debe ir el nombre clave para referenciarlo, en este caso se ha
+colocado ``\#fig-unsaac'' como nombre para poder referenciarlo, el
+resultado del código es:
+
+\begin{figure}
+
+\caption{\label{fig-unsaac}Unsaac logo}
+
+\centering{
+
+\includegraphics[width=0.2\linewidth,height=\textheight,keepaspectratio]{image/unsaac.png}
+
+}
+
+\end{figure}%
+
+\emph{\textbf{Nota: }el prefijo ``fig-'' es necesario para la
+referenciación}
+
+Para hacer la referencia cruzada de la figura anterior, solo es
+necesario colocar @fig-unsaac tal como colocamos en el nombre de
+referenciación. y se tendra:
+
+Ver figura~\ref{fig-unsaac} para \ldots{}
+
+\subsection{Figura de Python}\label{figura-de-python}
+
+Definimos el nombre de la figura en ``label: fig-nombredefigura''
+
+\begin{figure}
+
+\caption{\label{fig-chart}Polar axis plot}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{capitulo_1_files/figure-pdf/fig-chart-1.pdf}}
+
+}
+
+\end{figure}%
+
+ver figura~\ref{fig-chart} para \ldots(1)
+
+ver Figura~\ref{fig-chart} \ldots{} (2)
+
+la nominación ``figura x'' es la que predeterminamos en el archivo YAML,
+si se quiere colocar en mayúscula el prefijo ``Figura'' como en (2),
+solo colocamos {[}Figura @fig-nombredefigura{]} y se obtendrá en
+mayúscula, si se quiere hacer lo contrario puede editarlo en el archivo
+YAML.
+
+\subsection{Figura de R}\label{figura-de-r}
+
+De forma similar a lo de python con la referencia cruzada la aplicacion
+de r es lo mismo:
+
+ver figura~\ref{fig-airquality} para \ldots(1)
+
+ver Figura~\ref{fig-airquality} \ldots{} (2)
+
+\begin{figure}
+
+\caption{\label{fig-airquality}Temperature and ozone level.}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{capitulo_1_files/figure-pdf/fig-airquality-3.pdf}}
+
+}
+
+\end{figure}%
+
+\subsection{Referenciación de tablas
+markdown}\label{referenciaciuxf3n-de-tablas-markdown}
+
+\begin{longtable}[]{@{}lll@{}}
+\caption{Tabla para ver}\label{tbl-letters}\tabularnewline
+\toprule\noalign{}
+Col1 & Col2 & Col3 \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Col1 & Col2 & Col3 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A & B & C \\
+E & F & G \\
+A & G & G \\
+\end{longtable}
+
+Vea tabla~\ref{tbl-letters}, las tablas de r y python también se pueden
+referenciar muy similarmente a como se hizo con las figuras.
+
+\bookmarksetup{startatroot}
+
+\chapter{MARCO TEÓRICO CONCEPTUAL}\label{marco-teuxf3rico-conceptual}
+
+\section{Bases teóricas}\label{bases-teuxf3ricas}
+
+\section{Marco conceptual}\label{marco-conceptual}
+
+\pagebreak
+
+\bookmarksetup{startatroot}
+
+\chapter{HIPÓTESIS Y VARIABLES}\label{hipuxf3tesis-y-variables}
+
+\section{Hipótesis}\label{hipuxf3tesis}
+
+\section{Hipótesis general}\label{hipuxf3tesis-general}
+
+\section{Hipótesis específicas}\label{hipuxf3tesis-especuxedficas}
+
+\section{Identificación de variables e
+indicadores}\label{identificaciuxf3n-de-variables-e-indicadores}
+
+\blandscape
+
+\section{Operacionalización de
+variables}\label{operacionalizaciuxf3n-de-variables}
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1463}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1463}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1463}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1220}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1220}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0976}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0976}}
+  >{\centering\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1220}}@{}}
+\caption{Operacionalización de variable: Aspectos
+físico-oceanográficos}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+\textbf{Variable}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Definición conceptual}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Definición operacional}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Dimensiones}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Indicadores}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Unidad de medida}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Escala}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Valor final}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+\textbf{Variable}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Definición conceptual}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Definición operacional}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Dimensiones}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Indicadores}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Unidad de medida}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Escala}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\textbf{Valor final}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A & S & E & Temperatura & M & °C & De intervalo & \\
+& & & Salinidad & Porcentaje de salinidad de una muestra del mar & UPS &
+De razón & 0\% \\
+\end{longtable}
+
+\elandscape
+
+\bookmarksetup{startatroot}
+
+\chapter{METODOLOGÍA}\label{metodologuxeda}
+
+\section{Ámbito de estudio: localización política y
+geográfica}\label{uxe1mbito-de-estudio-localizaciuxf3n-poluxedtica-y-geogruxe1fica}
+
+\section{Tipo y nivel de
+investigación}\label{tipo-y-nivel-de-investigaciuxf3n}
+
+\section{Unidad de análisis}\label{unidad-de-anuxe1lisis}
+
+\section{Población de estudio}\label{poblaciuxf3n-de-estudio}
+
+\section{Muestra}\label{muestra}
+
+\section{Técnicas de selección de
+muestra}\label{tuxe9cnicas-de-selecciuxf3n-de-muestra}
+
+\section{Técnicas de recolección de
+información}\label{tuxe9cnicas-de-recolecciuxf3n-de-informaciuxf3n}
+
+\section{Técnicas de análisis e interpretación de la
+información.}\label{tuxe9cnicas-de-anuxe1lisis-e-interpretaciuxf3n-de-la-informaciuxf3n.}
+
+\section{Técnicas para demostrar la verdad o falsedad de las hipótesis
+planteadas}\label{tuxe9cnicas-para-demostrar-la-verdad-o-falsedad-de-las-hipuxf3tesis-planteadas}
+
+\bookmarksetup{startatroot}
+
+\chapter{RESULTADOS Y DISCUSIÓN}\label{resultados-y-discusiuxf3n}
+
+\section{Procesamiento, análisis, interpretación y discusión de
+resultados}\label{procesamiento-anuxe1lisis-interpretaciuxf3n-y-discusiuxf3n-de-resultados}
+
+\bookmarksetup{startatroot}
+
+\chapter*{CONCLUSIONES}\label{conclusiones}
+\addcontentsline{toc}{chapter}{CONCLUSIONES}
+
+\markboth{CONCLUSIONES}{CONCLUSIONES}
+
+Con base
+
+\bookmarksetup{startatroot}
+
+\chapter*{RECOMENDACIONES}\label{recomendaciones}
+\addcontentsline{toc}{chapter}{RECOMENDACIONES}
+
+\markboth{RECOMENDACIONES}{RECOMENDACIONES}
+
+Derivado
+
+\bookmarksetup{startatroot}
+
+\chapter*{BIBLIOGRAFÍA}\label{bibliografuxeda}
+\addcontentsline{toc}{chapter}{BIBLIOGRAFÍA}
+
+\markboth{BIBLIOGRAFÍA}{BIBLIOGRAFÍA}
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-opesq}
+Toledo Manrique, A. (2010). \emph{DECRETO SUPREMO Nº 016-2003-PRODUCE}.
+\url{https://cdn.www.gob.pe/uploads/document/file/3155190/D.S.\%20N\%C2\%BA\%20006-2022-PRODUCE.pdf.pdf}
+
+\end{CSLReferences}
+
+\bookmarksetup{startatroot}
+
+\chapter*{ANEXOS}\label{anexos}
+\addcontentsline{toc}{chapter}{ANEXOS}
+
+\markboth{ANEXOS}{ANEXOS}
+
+\blandscape
+
+\section*{Anexo A: Matriz de
+consistencia}\label{anexo-a-matriz-de-consistencia}
+\addcontentsline{toc}{section}{Anexo A: Matriz de consistencia}
+
+\markright{Anexo A: Matriz de consistencia}
+
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{anexo/consistencia.pdf}
+\elandscape \newpage
+
+\section*{Anexo B. Datos}\label{anexo-b.-datos}
+\addcontentsline{toc}{section}{Anexo B. Datos}
+
+\markright{Anexo B. Datos}
+
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{anexo/ph3.pdf}
+
+
+
+
+\end{document}

@@ -1,0 +1,24 @@
+# HIPÓTESIS Y VARIABLES
+
+## Hipótesis
+
+## Hipótesis general
+
+
+## Hipótesis específicas
+
+
+## Identificación de variables e indicadores
+
+
+\blandscape
+## Operacionalización de variables
+
+|**Variable**| **Definición conceptual** 	| **Definición operacional** 	| **Dimensiones** 	| **Indicadores**	| **Unidad de medida** 	| **Escala** 	| **Valor final** 	|
+|:----:	|:----:	|:----:	|:---:	|:---:	|:--:	|:--:	|:---:	|
+|A| S	| E	| Temperatura 	| M | °C | De intervalo 	|	|
+| |  	|  	| Salinidad 	| Porcentaje de salinidad de una muestra del mar 	| UPS 	| De razón 	| 0% 	|
+
+: Operacionalización de variable: Aspectos físico-oceanográficos
+
+\elandscape

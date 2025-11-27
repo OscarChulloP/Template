@@ -1,0 +1,21 @@
+{
+  "hash": "d0825c097203921948d6f82dc1222ea3",
+  "result": {
+    "engine": "knitr",
+    "markdown": "# Preface {.unnumbered}\n\nThis is a Quarto book.\n\nTo learn more about Quarto books visit <https://quarto.org/docs/books>.\n\n\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n\n\n\n\n\nLa estadística espacial estudia aquellos procesos que suceden en el espacio del que de una manera u otra, se conoce su ubicación. Desde el punto de vista estadístico, esta dependencia basada en la distancia puede modelizarse de distintas maneras utilizando las herramientas proporcionadas por la estadística espacial y se denominan como puntos georreferenciados (Rubio, 2022). La investigación tendrá un enfoque aplicativo del campo de la estadística espacial con el propósito de ampliar las técnicas con las que se desarrollan el proceso de análisis en la estadistica espacial para modelar fluctuaciones de los parámetros físico-químicos que se describieron en el mar.",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {
+      "knitr": [
+        "{\"type\":\"list\",\"attributes\":{},\"value\":[]}"
+      ]
+    },
+    "preserve": null,
+    "postProcess": false
+  }
+}

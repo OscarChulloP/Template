@@ -1,0 +1,31 @@
+\addtokomafont{disposition}{\rmfamily}
+\KOMAoptions{chapterprefix=false,appendixprefix=true}
+\KOMAoptions{headings=small}
+\setkomafont{pageheadfoot}{\normalfont\normalcolor\footnotesize}
+\setkomafont{pagenumber}{\normalfont\normalcolor\footnotesize}
+
+%%% Establecemos el formato de los capitulos en el texto
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\theequation}{\arabic{equation}}
+
+\usepackage{indentfirst}
+\usepackage{pdfpages}
+
+%%% Paquete para insertar paginas horizontales
+\usepackage{pdflscape}
+\newcommand{\blandscape}{\begin{landscape}}
+\newcommand{\elandscape}{\end{landscape}}
+
+\usepackage[none]{hyphenat}
+\usepackage[justification=raggedright,singlelinecheck=false]{caption}
+\DeclareCaptionFormat{myformat}{#1\par\itshape#3}
+\captionsetup{format=myformat}
+\renewcommand{\chapterlinesformat}[2]{%
+  \centering #2%
+}
+\usepackage{chngcntr}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}

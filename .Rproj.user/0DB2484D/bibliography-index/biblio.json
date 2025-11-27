@@ -1,0 +1,1383 @@
+{
+    "sources": [
+        {
+            "author": [
+                {
+                    "family": "Oyana",
+                    "given": "Tonny J."
+                }
+            ],
+            "edition": "2nd",
+            "id": "oyana",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "publisher": "Taylor & Francis Group",
+            "title": "Spatial analysis with r: Statistics,visualization, and computational methods",
+            "title-short": "Spatial analysis with r",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "SENAMHI",
+                    "given": "Dirección de Climatología",
+                    "suffix": "Dirección General de Meteorología"
+                }
+            ],
+            "container-title": "MINAM",
+            "id": "niño",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014,
+                        1
+                    ]
+                ]
+            },
+            "page": "36",
+            "title": "El fenómeno EL NIÑO en el perú",
+            "type": "chapter"
+        },
+        {
+            "URL": "https://www.bcrp.gob.pe/publicaciones/reporte-de-inflacion.html",
+            "author": [
+                {
+                    "family": "BCRP",
+                    "given": "Banco Central de Reserva del Perú"
+                }
+            ],
+            "id": "bcrp",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "title": "Reporte de inflación: Panorama actual y proyecciones macroeconómicas 2023-2025",
+            "title-short": "Reporte de inflación",
+            "type": "chapter"
+        },
+        {
+            "URL": "https://ogeiee.produce.gob.pe/index.php/shortcode/estadistica-pesquera/anuario-estadistico-pesquero-y-acuicola",
+            "author": [
+                {
+                    "family": "PRODUCE",
+                    "given": "Ministerio de la Producción del Perú"
+                }
+            ],
+            "id": "produce",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "title": "Anuario estadístico pesquero y acuícola 2023",
+            "type": "chapter"
+        },
+        {
+            "ISBN": "9781138311157",
+            "URL": "https://r-spatial.org/book/",
+            "author": [
+                {
+                    "family": "Pebesma",
+                    "given": "Edzer"
+                },
+                {
+                    "family": "Bivand",
+                    "given": "Roger S."
+                }
+            ],
+            "id": "Pebesma",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "publisher": "Chapman; Hall/CRC",
+            "title": "Spatial data science: With applications in r",
+            "title-short": "Spatial data science",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "family": "Goovaerts",
+                    "given": "Pierre"
+                }
+            ],
+            "container-title": "Technometrics",
+            "id": "inbook",
+            "issued": {
+                "date-parts": [
+                    [
+                        1997,
+                        1
+                    ]
+                ]
+            },
+            "page": "",
+            "title": "Geostatistics for natural resource evaluation",
+            "type": "chapter",
+            "volume": "42"
+        },
+        {
+            "author": [
+                {
+                    "family": "Giraldo",
+                    "given": "Ramón"
+                }
+            ],
+            "container-title": "Bogotá: Universidad Nacional de Colombia",
+            "id": "giraldo",
+            "issued": {
+                "date-parts": [
+                    [
+                        2002
+                    ]
+                ]
+            },
+            "title": "Introducción a la geoestadı́stica: Teorı́a y aplicación",
+            "title-short": "Introducción a la geoestadı́stica",
+            "type": "article-journal"
+        },
+        {
+            "DOI": "10.1017/CBO9781139013567",
+            "author": [
+                {
+                    "family": "Cameron",
+                    "given": "A. Colin"
+                },
+                {
+                    "family": "Trivedi",
+                    "given": "Pravin K."
+                }
+            ],
+            "edition": "2nd",
+            "id": "CameronTrivedi2013",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "publisher": "Cambridge University Press",
+            "publisher-place": "Cambridge",
+            "title": "Regression analysis of count data",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.gaceta.unam.mx/wp-content/uploads/2023/12/231214.pdf",
+            "author": [
+                {
+                    "family": "Lopez",
+                    "given": "Rafael"
+                }
+            ],
+            "id": "fito1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2019
+                    ]
+                ]
+            },
+            "publisher": "Gaceta UNAM",
+            "title": "El fitoplancton, básico para la vida en la tierra",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Falkowski",
+                    "given": "Paul G."
+                },
+                {
+                    "family": "Raven",
+                    "given": "John A."
+                }
+            ],
+            "id": "Falkowski2012",
+            "issued": {
+                "date-parts": [
+                    [
+                        2012
+                    ]
+                ]
+            },
+            "publisher": "Plenum Press",
+            "publisher-place": "New York, NY",
+            "title": "Primary productivity in the sea",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Talley",
+                    "given": "Lynne D."
+                }
+            ],
+            "edition": "6th",
+            "id": "Talley2011",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "publisher": "Academic Press",
+            "publisher-place": "Amsterdam",
+            "title": "Descriptive physical oceanography: An introduction",
+            "title-short": "Descriptive physical oceanography",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.cengage.com/p/oceanography-an-invitation-to-marine-science-11e-tom-s-garrison/",
+            "author": [
+                {
+                    "family": "Garrison",
+                    "given": "Tom S."
+                },
+                {
+                    "family": "Ellis",
+                    "given": "Robert"
+                }
+            ],
+            "edition": "11th",
+            "id": "Garrison2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "publisher": "Cengage Learning",
+            "publisher-place": "Boston, MA",
+            "title": "Oceanography: An invitation to marine science",
+            "title-short": "Oceanography",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Talley",
+                    "given": "Lynne D."
+                }
+            ],
+            "edition": "6th",
+            "id": "Talley2011",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "publisher": "Academic Press",
+            "publisher-place": "Amsterdam",
+            "title": "Descriptive physical oceanography: An introduction",
+            "title-short": "Descriptive physical oceanography",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.cengage.com/c/oceanography-an-invitation-to-marine-science-10e-garrison-ellis/9780357452752/",
+            "author": [
+                {
+                    "family": "Garrison",
+                    "given": "Tom S."
+                },
+                {
+                    "family": "Ellis",
+                    "given": "Robert"
+                }
+            ],
+            "edition": "11th",
+            "id": "Garrison2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "publisher": "Cengage Learning",
+            "publisher-place": "Boston, MA",
+            "title": "Oceanography: An invitation to marine science",
+            "title-short": "Oceanography",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.pearson.com/en-us/subject-catalog/p/essentials-of-oceanography/P200000003290/9780137593718/",
+            "author": [
+                {
+                    "family": "Trujillo",
+                    "given": "Alan P."
+                },
+                {
+                    "family": "Thurman",
+                    "given": "Harold V."
+                }
+            ],
+            "edition": "14th",
+            "id": "Trujillo2022",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "publisher": "Pearson",
+            "publisher-place": "Hoboken, NJ",
+            "title": "Essentials of oceanography",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "literal": "IPCC"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Masson-Delmotte",
+                    "given": "V."
+                },
+                {
+                    "family": "Zhai",
+                    "given": "P."
+                },
+                {
+                    "family": "Pirani",
+                    "given": "A."
+                },
+                {
+                    "family": "Connors",
+                    "given": "S. L."
+                },
+                {
+                    "family": "Péan",
+                    "given": "C."
+                },
+                {
+                    "family": "Berger",
+                    "given": "S."
+                },
+                {
+                    "family": "Caud",
+                    "given": "N."
+                },
+                {
+                    "family": "Chen",
+                    "given": "Y."
+                },
+                {
+                    "family": "Goldfarb",
+                    "given": "L."
+                },
+                {
+                    "family": "Gomis",
+                    "given": "M. I."
+                },
+                {
+                    "family": "Huang",
+                    "given": "M."
+                },
+                {
+                    "family": "Leitzell",
+                    "given": "K."
+                },
+                {
+                    "family": "Lonnoy",
+                    "given": "E."
+                },
+                {
+                    "family": "Matthews",
+                    "given": "J. B. R."
+                },
+                {
+                    "family": "Maycock",
+                    "given": "T. K."
+                },
+                {
+                    "family": "Waterfield",
+                    "given": "T."
+                },
+                {
+                    "family": "Yelekçi",
+                    "given": "Ö."
+                },
+                {
+                    "family": "Yu",
+                    "given": "R."
+                },
+                {
+                    "family": "Zhou",
+                    "given": "B."
+                }
+            ],
+            "id": "IPCC2021",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "publisher": "Intergovernmental Panel on Climate Change; Cambridge University Press",
+            "publisher-place": "Cambridge, United Kingdom; New York, NY, USA",
+            "title": "Climate change 2021: The physical science basis. Contribution of working group i to the sixth assessment report of the intergovernmental panel on climate change",
+            "title-short": "Climate change 2021",
+            "type": "report"
+        },
+        {
+            "author": [
+                {
+                    "family": "Kiørboe",
+                    "given": "Thomas"
+                }
+            ],
+            "id": "Kiorboe2021",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "publisher": "Chapman; Hall/CRC",
+            "publisher-place": "Boca Raton, FL",
+            "title": "A functional biology of zooplankton",
+            "type": "book"
+        },
+        {
+            "URL": "https://www.fao.org/fishery/docs/DOCUMENT/fcp/es/FI_CP_PE.pdf",
+            "author": [
+                {
+                    "family": "FAO",
+                    "given": "Food"
+                },
+                {
+                    "dropping-particle": "of the",
+                    "family": "United Nations",
+                    "given": "Agriculture Organization"
+                }
+            ],
+            "id": "fao",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "title": "Vision general del sector pesquero nacional del peru",
+            "type": ""
+        },
+        {
+            "URL": "https://www.geomapik.com/spatial-data-science/que-es-la-geoestadistica-r-qgis/#:~:text=La%20Geoestad%C3%ADstica%20forma%20parte%20de,dentro%20de%20la%20Estad%C3%ADstica%20Espacial.",
+            "author": [
+                {
+                    "family": "Estévez",
+                    "given": "Raúl"
+                }
+            ],
+            "id": "geoma",
+            "issued": {
+                "date-parts": [
+                    [
+                        2020
+                    ]
+                ]
+            },
+            "title": "¿Qué es la geoestadística? Análisis geoestadístico con r, ArcGIS y QGIS",
+            "type": ""
+        },
+        {
+            "URL": "http://tarwi.lamolina.edu.pe/licochea/propiedad2.html",
+            "author": [
+                {
+                    "family": "UNALM",
+                    "given": "Universidad Nacional Agraria La Molina"
+                }
+            ],
+            "id": "una",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "title": "Propiedades físicas del mar",
+            "type": ""
+        },
+        {
+            "URL": "https://www.lifeder.com/hidrobiologia/#qu-es-la-hidrobiologa",
+            "author": [
+                {
+                    "family": "Lifeder"
+                }
+            ],
+            "id": "life",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "title": "Hidrobiología",
+            "type": ""
+        },
+        {
+            "URL": "https://www.nationalgeographicla.com/medio-ambiente/2024/04/que-es-el-fenomeno-de-la-nina",
+            "author": [
+                {
+                    "family": "REDACCIÓN",
+                    "given": "NATIONAL GEOGRAPHIC"
+                }
+            ],
+            "id": "natio",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "title": "¿Qué es el fenómeno de la niña?",
+            "type": ""
+        },
+        {
+            "URL": "https://www.fundacionaquae.org/wiki/la-ancestral-salinidad-del-mar/",
+            "author": [
+                {
+                    "family": "AQUAE",
+                    "given": "Fundación"
+                }
+            ],
+            "id": "aqua",
+            "issued": {
+                "date-parts": [
+                    [
+                        2020
+                    ]
+                ]
+            },
+            "title": "La salinidad del mar ¿cómo se creó?",
+            "type": ""
+        },
+        {
+            "URL": "https://cdn.www.gob.pe/uploads/document/file/3155190/D.S.%20N%C2%BA%20006-2022-PRODUCE.pdf.pdf",
+            "author": [
+                {
+                    "family": "Toledo Manrique",
+                    "given": "Alejandro"
+                }
+            ],
+            "id": "opesq",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "title": "DECRETO SUPREMO Nº 016-2003-PRODUCE",
+            "type": ""
+        },
+        {
+            "URL": "https://www.uv.mx/cienciauv/files/2015/11/028-CyL-EL-MAR-CORRIENTES-OCEANICAS-01.pdf",
+            "author": [
+                {
+                    "family": "Tovar Cabañas",
+                    "given": "Rodrigo"
+                },
+                {
+                    "family": "Vázquez Espinosa",
+                    "given": "Shany Arely"
+                }
+            ],
+            "id": "mar",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "title": "EL MAR y LAS CORRIENTES OCEÁNICAS (el futuro de la oceanografía)",
+            "type": ""
+        },
+        {
+            "URL": "https://cienciasycosas.com/2011/09/25/publicado-el-mapamundi-de-la-salinidad-en-la-superficie-oceanica/",
+            "author": [
+                {
+                    "family": "Andresrguez"
+                }
+            ],
+            "id": "sali",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011
+                    ]
+                ]
+            },
+            "title": "Publicado el mapamundi de la salinidad en la superficie oceánica",
+            "type": ""
+        },
+        {
+            "URL": "https://lageografia.com/geografia-regional/peru/el-mar-peruano",
+            "author": [
+                {
+                    "family": "López",
+                    "given": "Miriam"
+                },
+                {
+                    "family": "Vaca",
+                    "given": "Miguel"
+                }
+            ],
+            "id": "sali2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2016
+                    ]
+                ]
+            },
+            "title": "El mar peruano",
+            "type": ""
+        },
+        {
+            "URL": "https://www.seio.es/wp-content/uploads/2022/05/Marzo2022_Estadistica.pdf",
+            "author": [
+                {
+                    "family": "Gómez Rubio",
+                    "given": "Virgilio"
+                }
+            ],
+            "id": "seio",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "title": "Una introducción a la estadística espacial",
+            "type": ""
+        },
+        {
+            "URL": "https://energy5.com/es/el-impacto-de-la-acidificaci243n-de-los-oc233anos-en-la-vida-marina",
+            "author": [
+                {
+                    "family": "Energy5"
+                }
+            ],
+            "id": "energy",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "title": "El impacto de la acidificación de los océanos en la vida marina",
+            "type": ""
+        },
+        {
+            "URL": "https://www.nationalgeographic.es/medio-ambiente/que-es-la-acidificacion-de-los-oceanos-y-por-que-se-produce",
+            "author": [
+                {
+                    "family": "Borunda",
+                    "given": "Alejandra"
+                }
+            ],
+            "id": "ng",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "title": "¿Qué es la acidificación de los océanos y por qué se produce?",
+            "type": ""
+        },
+        {
+            "URL": "https://repositorio.imarpe.gob.pe/bitstream/20.500.12958/1388/1/ENSAYO%20DE%20OCEANOGRAFIA%20FISICA%20POR%20ZACARIAS%20POPOVICI%20Y%20GLORIA.pdf",
+            "author": [
+                {
+                    "family": "Popovici",
+                    "given": "Zacarias"
+                },
+                {
+                    "family": "Chacon de Popovici",
+                    "given": "Gloria"
+                }
+            ],
+            "id": "zaca",
+            "issued": {
+                "date-parts": [
+                    [
+                        1966
+                    ]
+                ]
+            },
+            "title": "Ensayo de oceanografía física",
+            "type": ""
+        },
+        {
+            "URL": "https://www.iaea.org/es/newscenter/news/acidificacion-oceanos-deficinicion",
+            "author": [
+                {
+                    "family": "Liou",
+                    "given": "Joanne"
+                }
+            ],
+            "id": "ph",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "publisher": "IAEA: Organismo Internacional de Energia Atómica",
+            "title": "¿Qué es la acidificación de los océanos?",
+            "type": ""
+        },
+        {
+            "URL": "https://www.gob.pe/institucion/minam/noticias/500248-conservacion-de-la-biodiversidad-marina-es-una-de-las-prioridades-para-el-minam",
+            "author": [
+                {
+                    "family": "MINAM"
+                }
+            ],
+            "id": "intro",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "publisher": "MINAM: Ministerio del Ambiente",
+            "title": "Conservación de la biodiversidad marina es una de las prioridades para el minam",
+            "type": ""
+        },
+        {
+            "URL": "https://www.gob.pe/institucion/minam/noticias/189238-minam-fortalece-capacidades-de-pescadores-y-autoridades-regionales",
+            "author": [
+                {
+                    "family": "MINAM"
+                }
+            ],
+            "id": "intro2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2020
+                    ]
+                ]
+            },
+            "publisher": "MINAM: Ministerio del Ambiente",
+            "title": "MINAM fortalece capacidades de pescadores y autoridades regionales",
+            "type": ""
+        },
+        {
+            "URL": "https://www.researchgate.net/publication/242771987_Spatial_Econometrics_and_Spatial_Statistics",
+            "author": [
+                {
+                    "family": "Getis",
+                    "given": "Arthur"
+                },
+                {
+                    "family": "Mur",
+                    "given": "Jesus"
+                },
+                {
+                    "family": "Zoller",
+                    "given": "Henry"
+                },
+                {
+                    "family": "Mur",
+                    "given": "J."
+                },
+                {
+                    "family": "Fingleton",
+                    "given": "Bernard"
+                },
+                {
+                    "family": "Smith",
+                    "given": "T."
+                },
+                {
+                    "family": "Plotnikova",
+                    "given": "Maria"
+                }
+            ],
+            "id": "getis",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004,
+                        1
+                    ]
+                ]
+            },
+            "page": "",
+            "title": "Spatial econometrics and spatial statistics",
+            "type": "article-journal"
+        },
+        {
+            "URL": "https://www.gaceta.unam.mx/wp-content/uploads/2023/12/231214.pdf",
+            "author": [
+                {
+                    "family": "Cisneros",
+                    "given": "Elizabeth"
+                }
+            ],
+            "id": "vene",
+            "issued": {
+                "date-parts": [
+                    [
+                        2008
+                    ]
+                ]
+            },
+            "publisher": "Universidad Pedagógica Experimental Libertador",
+            "title": "Fluctuaciones anuales de la temperatura, salinidad, pH y alcalinidad totalen aguas superficiales de isla larga, estado carabobo, venezuela",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Guillén",
+                    "given": "Oscar"
+                },
+                {
+                    "family": "Calienes",
+                    "given": "Ruth"
+                },
+                {
+                    "family": "Izaguirre de Rondán",
+                    "given": "Raquel"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "ogui",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1969,
+                        6
+                    ]
+                ]
+            },
+            "page": "49-76",
+            "title": "Contribución al estudio del ambiente de la anchoveta (engraulis ringens j.)",
+            "type": "article-journal",
+            "volume": "2"
+        },
+        {
+            "author": [
+                {
+                    "family": "Santander",
+                    "given": "Haydeé"
+                },
+                {
+                    "family": "Sandoval de Castillo",
+                    "given": "Olinda"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "osan",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1969
+                    ]
+                ]
+            },
+            "page": "80-126",
+            "title": "Desarrollo y distribución de huevos y larvas de merluza, merluccius gayi (guichenot) en la costa peruana",
+            "type": "article-journal",
+            "volume": "2"
+        },
+        {
+            "author": [
+                {
+                    "family": "Guillén",
+                    "given": "Oscar"
+                },
+                {
+                    "family": "Zuta",
+                    "given": "Salvador"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "oscarg",
+            "issue": "5",
+            "issued": {
+                "date-parts": [
+                    [
+                        1970,
+                        6
+                    ]
+                ]
+            },
+            "page": "157-324",
+            "title": "Oceanografía de las aguas costeras del perú",
+            "type": "article-journal",
+            "volume": "2"
+        },
+        {
+            "author": [
+                {
+                    "dropping-particle": "del",
+                    "family": "Mar del Perú",
+                    "given": "IMARPE: Instituto"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "imar",
+            "issue": "9",
+            "issued": {
+                "date-parts": [
+                    [
+                        1972,
+                        7
+                    ]
+                ]
+            },
+            "page": "525-599",
+            "title": "Tercera sesión del panel de expertos sobre la dinámica de la población de anchoveta peruana, julio de 1972",
+            "type": "article-journal",
+            "volume": "2"
+        },
+        {
+            "author": [
+                {
+                    "family": "Santander",
+                    "given": "Haydeé"
+                },
+                {
+                    "family": "Sandoval de Castillo",
+                    "given": "Olinda"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "santa",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1977,
+                        9
+                    ]
+                ]
+            },
+            "page": "73-94",
+            "title": "Variaciones en la intensidad del desove de la sardina sardinops sagax sagax (j) en la costa peruana en los años 1966-1973",
+            "type": "article-journal",
+            "volume": "3"
+        },
+        {
+            "author": [
+                {
+                    "family": "Villavicencio R.",
+                    "given": "Zoila"
+                },
+                {
+                    "family": "Muck",
+                    "given": "Peter"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "zovi",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1983,
+                        5
+                    ]
+                ]
+            },
+            "page": "52-68",
+            "title": "Costos metabolicos de engraulis ringens y sardinops sagax en relacion al peso, temperatura y el nivel de actividad",
+            "type": "article-journal",
+            "volume": "7"
+        },
+        {
+            "author": [
+                {
+                    "family": "Espino Sánchez",
+                    "given": "Marco"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "espi",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1990,
+                        12
+                    ]
+                ]
+            },
+            "page": "1-27",
+            "title": "El niño: Su impacto sobre los peces demersales del perú",
+            "title-short": "El niño",
+            "type": "article-journal",
+            "volume": "14"
+        },
+        {
+            "author": [
+                {
+                    "family": "León",
+                    "given": "Violeta"
+                },
+                {
+                    "family": "Paulmier",
+                    "given": "Aurelian"
+                },
+                {
+                    "family": "Ledesma Rivera",
+                    "given": "Jesús"
+                },
+                {
+                    "family": "Croot",
+                    "given": "Peter"
+                },
+                {
+                    "family": "Graco",
+                    "given": "Michelle"
+                },
+                {
+                    "family": "Flores Gonzáles",
+                    "given": "Georgina"
+                },
+                {
+                    "family": "Morón Antonio",
+                    "given": "Octavio"
+                },
+                {
+                    "family": "Tenorio",
+                    "given": "José"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "phde",
+            "issue": "1-2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011,
+                        12
+                    ]
+                ]
+            },
+            "page": "19-24",
+            "title": "pH como un trazador de la variabilidad biogeoquímica en el sistema de humboldt",
+            "type": "article-journal",
+            "volume": "26"
+        },
+        {
+            "author": [
+                {
+                    "family": "Tenorio",
+                    "given": "José"
+                },
+                {
+                    "family": "Flores Palomares",
+                    "given": "Roberto"
+                },
+                {
+                    "family": "Domínguez Obregón",
+                    "given": "Noel"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "ashi",
+            "issue": "1-2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2011,
+                        12
+                    ]
+                ]
+            },
+            "page": "59-64",
+            "title": "Aspectos hidrológicos en el fondo marino peruano asociados a la extensión sur de la corriente cromwell (ESCC) entre 3° y 7°s",
+            "type": "article-journal",
+            "volume": "26"
+        },
+        {
+            "author": [
+                {
+                    "family": "Buzai",
+                    "given": "Gustavo D."
+                },
+                {
+                    "family": "Montes",
+                    "given": "Eloy"
+                }
+            ],
+            "edition": "first",
+            "id": "book1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "publisher": "Colección Espacialidades 9",
+            "publisher-place": "Buenos Aires - Argentina",
+            "title": "Estadística espacial: Fundamentos y aplicación con sistemas de información geográfica",
+            "title-short": "Estadística espacial",
+            "type": "book"
+        },
+        {
+            "URL": "https://rubenfcasal.github.io/book_remuestreo/introducci%C3%B3n.html",
+            "author": [
+                {
+                    "family": "Cao Abad",
+                    "given": "Ricardo"
+                },
+                {
+                    "family": "Fernández Casal",
+                    "given": "Rubén"
+                }
+            ],
+            "id": "boot1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "title": "Técnicas de remuestreo",
+            "type": ""
+        },
+        {
+            "URL": "https://rdu.unc.edu.ar/bitstream/handle/11086/4829/Debelis%2c%20S.%20P.%20La%20variabilidad%20espacial%20en%20tierras%20hidrohalom%c3%b3rficas%20.pdf?isAllowed=y&sequence=1",
+            "author": [
+                {
+                    "family": "Silvina",
+                    "given": "Debelis"
+                }
+            ],
+            "id": "tesis1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2017
+                    ]
+                ]
+            },
+            "title": "LA VARIABILIDAD ESPACIAL EN TIERRAS HIDROHALOMÓRFICAS",
+            "type": ""
+        },
+        {
+            "author": [
+                {
+                    "family": "González Cárdenas",
+                    "given": "J. Rubén"
+                }
+            ],
+            "container-title": "Boletín Instituto del Mar del Perú",
+            "id": "ocean1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2006,
+                        2
+                    ]
+                ]
+            },
+            "page": "1-5",
+            "title": "La oceanografía moderna",
+            "type": "article-journal"
+        },
+        {
+            "author": [
+                {
+                    "family": "Moraga",
+                    "given": "Paula"
+                }
+            ],
+            "edition": "1st",
+            "id": "booken",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "publisher": "CRC PRESS",
+            "title": "Spatial statistics for data science: Theory and practice with r",
+            "title-short": "Spatial statistics for data science",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Gelfant",
+                    "given": "Alan E."
+                },
+                {
+                    "family": "Diggle",
+                    "given": "Peter J."
+                },
+                {
+                    "family": "Fuentes",
+                    "given": "Montserrat"
+                },
+                {
+                    "family": "Guttorp",
+                    "given": "Peter"
+                }
+            ],
+            "edition": "1st",
+            "id": "handbook",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "publisher": "CRC PRESS",
+            "title": "Handbook of spatial statistics",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Fernández Casal",
+                    "given": "Rubén"
+                },
+                {
+                    "family": "Cotos Yañez",
+                    "given": "Tomás"
+                }
+            ],
+            "edition": "Enero de 2022",
+            "id": "espaR",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "publisher": "bookdown",
+            "title": "Estadística espacial con r",
+            "type": "book"
+        },
+        {
+            "URL": "https://mgimond.github.io/Spatial/",
+            "author": [
+                {
+                    "family": "Gimond",
+                    "given": "Manuel"
+                }
+            ],
+            "edition": "Agosto de 2025",
+            "id": "gis25",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "publisher": "github pages",
+            "title": "Intro to GIS and spatial analysis",
+            "type": "book"
+        },
+        {
+            "ISBN": "978-1118676950",
+            "author": [
+                {
+                    "family": "Longley",
+                    "given": "Paul A."
+                },
+                {
+                    "family": "Goodchild",
+                    "given": "Michael F."
+                },
+                {
+                    "family": "Maguire",
+                    "given": "David J."
+                },
+                {
+                    "family": "Rhind",
+                    "given": "David W."
+                }
+            ],
+            "edition": "4th",
+            "id": "Longley2015",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "publisher": "Wiley",
+            "publisher-place": "Hoboken, NJ",
+            "title": "Geographic information science and systems",
+            "type": "book"
+        },
+        {
+            "ISSN": " 1316-6077 ",
+            "URL": "https://www.redalyc.org/articulo.oa?id=36012424010 ",
+            "abstract": "",
+            "author": [
+                {
+                    "family": "Instituto de Investigación de Recursos Biológicos Alexander Von Humboldt"
+                }
+            ],
+            "container-title": "Geoenseñanza",
+            "id": "geos1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2006
+                    ]
+                ]
+            },
+            "keyword": "",
+            "title": "Los sistemas de información geográfica",
+            "type": "article-journal"
+        }
+    ],
+    "project_biblios": [
+        "references.bib"
+    ]
+}

@@ -1,0 +1,8 @@
+"0","## Subida de datos"
+"0","#| tbl-cap: "
+"0","#|   - ""Datos de temperatura y salinidad (header)"""
+"0","#| label: tbl-tables"
+"0","library(readxl)"
+"0","library(tidyverse)"
+"0","library(kableExtra)"
+"0","datos<-read_xlsx(""2017/temp_sali.xlsx"")"
