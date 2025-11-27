@@ -3,7 +3,7 @@
     "path": "C:/Users/USUARIO/OneDrive/Escritorio/Template/capitulo_1.qmd",
     "project_path": "capitulo_1.qmd",
     "type": "quarto_markdown",
-    "hash": "2846879648",
+    "hash": "3239253072",
     "contents": "",
     "dirty": false,
     "created": 1764215085723.0,
@@ -13,15 +13,15 @@
         "rmdVisualMode": "false",
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "176,121",
+        "cursorPosition": "176,22",
         "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1764215177,
+    "lastKnownWriteTime": 1764217684,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1764215177203,
+    "last_content_update": 1764219271993,
     "read_only": false,
     "read_only_alternatives": []
 }

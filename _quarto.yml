@@ -17,13 +17,11 @@ orcid1: "0000-0000-0000-0001"
 asesor1: "Nombre del asesor 1"
 asesor1orcid: "0000-0000-0000-0011" ## Si se desea se puede 
 ## ampliar esta seccion para un segundo asesor
-
+fecha: "2025"
 ## Formato del libro
 book:
   # Coloca el titulo de tu tesis
   title: "Título de mi tesis"
-  date: "2025"
-  date-format: "YYYY"
   # En chapters debes enumerar todos los archivos qmd, 
   # OJO: a "index.qmd" no le puedes cambiar el nombre
   chapters:

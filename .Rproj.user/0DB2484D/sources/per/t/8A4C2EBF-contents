@@ -1,0 +1,112 @@
+\pagenumbering{roman} %%numeracion en numeros romanos hasta antes de indice
+\thispagestyle{empty} %% Se omite la numeracion para la carátula
+
+                    %%%%% CARÁTULA %%%%%
+\hspace{0.075\textwidth} 
+\begin{minipage}[b][\textheight][s]{0.85\textwidth}
+
+%% Formalidad, encabezado nombrev de: U,Facultad,etc
+\begin{center}
+\textbf{\large{$universidad$}} \\
+\textbf{\large{$facultad$}} \\
+\textbf{\large{$escuela$}} \\
+\vspace{1\baselineskip}
+
+%% Logo central
+$if(cover)$\includegraphics[width=3cm]{$cover$}$endif$
+\vspace{1\baselineskip}
+
+% Parte tesis encuadrada
+\Large{\textbf{TESIS:}} \\
+\hrulefill \\
+{\Large\bfseries{$title$}} \\
+\hrulefill 
+\end{center}
+
+%%%% Editar a criterio propio
+\large{
+\flushleft 
+\hspace{6cm} \textbf{PRESENTADO POR:} \\ \hspace{6cm}
+%%%% Autor 1 %%%%
+\large{$autor1$}\\
+\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm} $orcid1$ \\
+%%%% Autor 2 DESHABILITADO
+%\hspace{6cm} \large{$autor2$}\\
+%\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm} $orcid2$ \\
+
+\smallskip
+\hspace{6cm} \textbf{PARA OPTAR AL TÍTULO} \\
+\hspace{6cm} \textbf{PROFESIONAL DE LICENCIADO} \\
+\hspace{6cm} \textbf{EN MATEMÁTICA MENCIÓN} \\
+\hspace{6cm} \textbf{ESTADÍSTICA} \\
+\smallskip
+
+\smallskip
+\hspace{6cm} \textbf{ASESOR(A):} \\ \hspace{6cm}
+{\large{$asesor1$}} \\
+\hspace{6cm} \textbf{ORCID:} \\ \hspace{6cm} $asesor1orcid$
+}
+
+\vfill
+
+\begin{center}
+\Large{$departamento$ - $pais$} \\
+\Large{$fecha$}
+\vspace{0.1\textheight}
+\end{center}
+\end{minipage}
+
+%%%%%%%%% FIN DE CARÁTULA %%%%%
+
+%%% Colocar capitulo y pagina sobre el índice
+\addtocontents{toc}{\hspace{-0.1mm} \textbf{Capítulos}}
+\addtocontents{toc}{\hfill \textbf{Página} \par}
+\addtocontents{toc}{\vspace{-2mm} \hspace{-7.5mm} \hrule \par}
+
+%%% Editar dedicatoria
+$if(dedicatoria1)$
+\begin{flushright}
+  \vspace*{5cm}
+\textit{\textbf{\large{Dedicatoria}}} \\
+\vspace{1em}
+\begin{minipage}{10cm}
+\textit{$dedicatoria1$}
+\vspace{1em} \\
+\textit{$dedicatoria2$}
+\vspace{1em} \\
+\textit{$dedicatoria3$}
+\vspace{1em} \\
+\textit{$dedicatoria4$}
+\vspace{1em} \\
+\textit{$dedicatoria5$} \\
+\vspace*{1em} \\
+\end{minipage} \\
+
+\textit{Oscar} \\ %%% Nombre del autor de la dedicatoria
+\end{flushright}
+$endif$
+
+\pagebreak %% no quitar porque se juntara todo
+
+%% Editar agradecimiento
+$if(agradecimiento1)$
+\begin{minipage}{10cm}
+\begin{center}
+\textbf{AGRADECIMIENTOS}
+\end{center}
+
+$agradecimiento1$
+\vspace{1em} \\
+$agradecimiento2$
+\vspace{1em} \\
+$agradecimiento3$
+\vspace{1em} \\
+$agradecimiento4$ 
+\vspace{1em} \\
+$agradecimiento5$
+\vspace{1em} \\
+$agradecimiento6$
+\end{minipage}
+
+$endif$
+%\flushleft

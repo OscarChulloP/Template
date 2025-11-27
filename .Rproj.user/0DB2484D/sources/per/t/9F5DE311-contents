@@ -114,6 +114,10 @@ Ver @fig-unsaac para ...
 
 Definimos el nombre de la figura en "label: fig-nombredefigura"
 
+```{r, echo=FALSE}
+reticulate::py_require("matplotlib")
+```
+
 ```{python, echo=FALSE}
 #| class-output: OutputCode
 #| fig-cap: "Polar axis plot"
